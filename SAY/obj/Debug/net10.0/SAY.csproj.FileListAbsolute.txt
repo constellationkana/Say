@@ -1,0 +1,15 @@
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\bin\Debug\net10.0\SAY.exe
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\bin\Debug\net10.0\SAY.deps.json
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\bin\Debug\net10.0\SAY.runtimeconfig.json
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\bin\Debug\net10.0\SAY.dll
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\bin\Debug\net10.0\SAY.pdb
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.AssemblyInfoInputs.cache
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.AssemblyInfo.cs
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.csproj.CoreCompileInputs.cache
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.sourcelink.json
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.dll
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\refint\SAY.dll
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.pdb
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\SAY.genruntimeconfig.cache
+C:\Users\const\OneDrive\Documents\GitHub\Say\SAY\obj\Debug\net10.0\ref\SAY.dll
